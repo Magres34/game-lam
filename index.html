@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Aventura LAM!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <div id="score-text">Puntos: <span>0</span></div>
+        <div id="dino"></div>
+        <div id="ground"></div>
+    </div>
+
+    <!-- Preguntas -->
+    <div id="question-overlay">
+        <div id="question-box">
+            <h2 id="question-text"></h2>
+            <div id="options-container"></div>
+            <input type="text" id="answer-input" placeholder="Escribe tu respuesta">
+            <button id="submit-btn">✅ ¡Responder!</button>
+        </div>
+    </div>
+
+    <!-- Final -->
+    <div id="final-screen">
+        <div id="final-box">
+            <h2>🎉 ¡Juego Terminado! 🎉</h2>
+            <p>Obtuviste <span id="final-score-text">0</span> respuestas correctas.</p>
+            <p id="message"></p>
+            <button id="restart-btn">🔄 Volver a Jugar</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
